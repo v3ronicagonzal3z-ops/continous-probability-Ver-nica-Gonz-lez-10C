@@ -1,0 +1,143 @@
+/* =========================
+   GENERAL
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #dc67f0;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   TITLES
+========================= */
+
+h1 {
+    text-align: center;
+    color: #6e1ea7;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #4b0e74;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    background: rgb(174, 72, 238);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h2 {
+    color: #8e3dbd;
+    margin-top: 0;
+}
+
+/* =========================
+   LABELS
+========================= */
+
+label {
+    font-weight: bold;
+    color: #444;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+select {
+    padding: 10px;
+    border: 2px solid #79248f;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 15px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    background: #8609ac;
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    padding: 12px 22px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #a41fab;
+}
+
+/* =========================
+   GRAPH
+========================= */
+
+#graph {
+    margin-top: 25px;
+}
+
+/* =========================
+   RESULT
+========================= */
+
+#result {
+    font-size: 18px;
+    font-weight: bold;
+    color: #400749;
+}
+
+/* =========================
+   HISTOGRAM
+========================= */
+
+#histogram {
+    margin-top: 20px;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+    color: #6b2e74;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
